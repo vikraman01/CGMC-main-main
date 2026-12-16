@@ -1555,3 +1555,116 @@ OUR RECRUITER
     transform: translateX(-100%);
   }
 }
+
+
+/* Footer layout correction: remove legacy oversized mobile spacing and keep
+   contact actions and social links in the normal document flow. */
+@media (max-width: 767.98px) {
+  .footer {
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .footer > .container.py-5 {
+    padding-top: 2rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  .footer > .container.py-5 > .row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem !important;
+  }
+
+  .footer > .container.py-5 > .row > [class*="col-"] {
+    width: 100%;
+    max-width: 100%;
+    flex: 0 0 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    text-align: center;
+  }
+
+  .footer-logo {
+    display: block;
+    width: 76px;
+    max-height: 76px;
+    object-fit: contain;
+    margin: 0 auto 1rem;
+  }
+
+  .footer .button_container-f,
+  .footer .button_container-f2,
+  .footer .button_container-f3 {
+    position: static;
+    display: block;
+    width: 100%;
+    margin: 0.75rem auto !important;
+  }
+
+  .footer .button_container-f .btn-f,
+  .footer .button_container-f2 .btn-f2,
+  .footer .button_container-f3 .btn-f3 {
+    width: min(100%, 260px);
+    margin: 0 auto;
+    padding: 12px 18px;
+    white-space: normal;
+  }
+
+  .footer .copyright {
+    margin-top: 0 !important;
+    padding: 1rem 0 !important;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .footer .copyright .row {
+    row-gap: 0.75rem;
+  }
+
+  .footer .footer-menu {
+    text-align: center;
+  }
+
+  .footer-content {
+    padding: 1.5rem 1rem !important;
+  }
+
+  #college-social-footer {
+    position: static !important;
+    clear: both;
+    width: 100%;
+    padding: 1.25rem 1rem !important;
+    margin: 0;
+  }
+
+  #college-social-footer .college-social-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  #college-social-footer .college-social-heading {
+    flex: 0 0 100%;
+    margin: 0 0 0.25rem;
+  }
+
+  #college-social-footer .college-social-link {
+    min-width: 112px;
+    padding: 0.55rem 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .footer .button_container-f,
+  .footer .button_container-f2,
+  .footer .button_container-f3 {
+    position: static;
+    display: block;
+    margin: 0 0 1rem !important;
+  }
+}
