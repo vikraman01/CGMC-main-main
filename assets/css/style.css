@@ -353,12 +353,25 @@ General Section
   margin: auto;
 }
 
-@media (min-width: 650px) {
+.features-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  min-width: 0;
+}
+
+.features-text,
+.features-image {
+  min-width: 0;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
   .features-group {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
     gap: 3rem;
-    align-items: stretch;
+    align-items: start;
   }
 }
 
@@ -1134,7 +1147,7 @@ Notice Board
   }
 
   .features-group {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
   }
 
@@ -1779,5 +1792,40 @@ OUR RECRUITER
 
   .footer .footer-action {
     width: min(100%, 300px);
+  }
+}
+
+
+/* Tablet and mobile: keep the welcome copy full-width and place desk cards below it. */
+@media (max-width: 991.98px) {
+  .features-grid {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .features-group {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.25rem;
+  }
+
+  .features-text,
+  .features-image,
+  .features-image #genre-1,
+  .features-image #genre-1 > .container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .features-image #genre-1 {
+    padding: 1rem 0;
+  }
+
+  .features-image .genre-1-row {
+    justify-content: center;
+    row-gap: 0.75rem;
   }
 }
