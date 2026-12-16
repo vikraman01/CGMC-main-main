@@ -1658,13 +1658,3 @@ OUR RECRUITER
     padding: 0.55rem 1rem;
   }
 }
-
-@media (min-width: 768px) {
-  .footer .button_container-f,
-  .footer .button_container-f2,
-  .footer .button_container-f3 {
-    position: static;
-    display: block;
-    margin: 0 0 1rem !important;
-  }
-}
