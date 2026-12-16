@@ -346,7 +346,7 @@ General Section
 .features-grid {
   padding: 1rem;
   display: grid;
-  grid-template-colu: 1fr;
+  grid-template-columns: 1fr;
   gap: 3rem;
   justify-content: center;
   max-width: 90%;
@@ -356,7 +356,7 @@ General Section
 @media (min-width: 650px) {
   .features-group {
     display: grid;
-    grid-template-colu: 2fr 1fr;
+    grid-template-columns: 2fr 1fr;
     gap: 3rem;
     align-items: stretch;
   }
@@ -1066,6 +1066,87 @@ Notice Board
 
 .clr {
   clear: both;
+}
+
+
+/* Mobile layout fixes: keep the notice board readable without horizontal clipping. */
+@media (max-width: 767.98px) {
+  .notice-section {
+    height: auto;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    overflow: visible;
+    background-size: cover;
+  }
+
+  .notice-section .NoticeBox2,
+  .notice-section .MidlinksOBox2,
+  .notice-section .YourSucces2 {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 0;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    border-right: 0;
+  }
+
+  .notice-section .NoticeBox2 {
+    background: none;
+    text-align: center;
+  }
+
+  .notice-section .NoticeBox2 h1 {
+    margin: 0;
+    font-size: 1.15rem !important;
+    line-height: 1.2;
+  }
+
+  .notice-section .MidlinksOBox2 p,
+  .notice-section .YourSucces2 p {
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    font-size: 0.9rem;
+  }
+
+  .notice-section marquee {
+    height: auto;
+    display: block;
+  }
+
+  .notice-section ul {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  .notice-section ul li {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features-group {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .footer .copyright {
+    margin-top: 1.5rem;
+    padding: 1rem 0;
+  }
+
+  #college-social-footer {
+    position: static;
+    clear: both;
+  }
 }
 
 /* =========================
