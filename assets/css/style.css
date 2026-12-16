@@ -1705,3 +1705,79 @@ OUR RECRUITER
     max-width: 100%;
   }
 }
+
+
+/* Footer action links: single, predictable layout across screen sizes. */
+.footer .footer-contact-column {
+  min-width: 0;
+}
+
+.footer .footer-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+}
+
+.footer .footer-action {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: min(100%, 270px);
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 2px;
+  overflow: hidden;
+  background: #2e3192;
+  box-shadow: 0 6px 16px rgba(0,0,0,.24);
+  color: #fff !important;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.footer .footer-action::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 7px;
+  background: #a17cff;
+  transition: width .2s ease;
+}
+
+.footer .footer-action:hover,
+.footer .footer-action:focus-visible {
+  color: #fff !important;
+  background: #252879;
+  text-decoration: none;
+}
+
+.footer .footer-action:hover::before,
+.footer .footer-action:focus-visible::before {
+  width: 12px;
+}
+
+@media (max-width: 767.98px) {
+  .footer .footer-contact-column {
+    display: block;
+    width: 100%;
+  }
+
+  .footer .footer-actions {
+    align-items: center;
+    gap: 12px;
+  }
+
+  .footer .footer-action {
+    width: min(100%, 300px);
+  }
+}
