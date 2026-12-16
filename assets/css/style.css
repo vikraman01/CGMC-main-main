@@ -1289,7 +1289,7 @@ CONTACT US PAGE
 }
 
 .container-c .card:nth-child(1) .box .content a {
-  background: A17CFF;
+  background: #a17cff;
 }
 
 .container-c .card .box {
@@ -1420,7 +1420,7 @@ OUR RECRUITER
   padding: 8em 2em;
 }
 
-@keyfra scroll {
+@keyframes scroll {
   0% {
     transform: translateX(0);
   }
