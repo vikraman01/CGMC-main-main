@@ -3,7 +3,7 @@
 (function () {
   function addCollegeSocialLinks() {
     if (document.getElementById("college-social-footer")) return;
-    var footer = document.querySelector("footer");
+    var footer = document.querySelector("footer, .footer");
     if (!footer) {
       footer = document.createElement("footer");
       footer.className = "college-social-footer";
@@ -11,7 +11,7 @@
     }
     var section = document.createElement("div");
     section.id = "college-social-footer";
-    section.setAttribute("aria-label", "Follow Government Cuddalore Medical College and Hospital");
+    section.setAttribute("aria-label", "Follow Government medical College and Hospital Cuddalore district");
     section.innerHTML =
       '<div class="college-social-inner">' +
         '<span class="college-social-heading">Connect with us</span>' +
