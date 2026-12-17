@@ -1,0 +1,17 @@
+{
+  "name": "gmch-cuddalore-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website and local staff-management helper for Government Medical College and Hospital, Cuddalore District",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2",
+    "multer": "^2.0.2"
+  }
+}
