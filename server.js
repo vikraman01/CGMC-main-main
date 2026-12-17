@@ -119,6 +119,6 @@ app.post('/add-staff', (req, res) => {
   });
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, '127.0.0.1', () => {
   console.log('Staff manager running at http://localhost:' + PORT + '/admin_staff.html');
 });
