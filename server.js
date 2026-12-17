@@ -96,12 +96,12 @@ app.post('/add-staff', (req, res) => {
 
       const info = $('<div>').addClass('person-info');
       info.append($('<h3>').addClass('full-name').text(name.trim()));
-      info.append($('<span>').addClass('speciality').append($('<b>').text('Designation: '), document.createTextNode(' ' + designation.trim())));
+      info.append($('<span>').addClass('speciality').text('Designation: ' + designation.trim()));
       info.append('<br>');
-      info.append($('<span>').addClass('speciality').append($('<b>').text('TNMC Registration Number: '), document.createTextNode(' ' + reg.trim())));
+      info.append($('<span>').addClass('speciality').text('TNMC Registration Number: ' + reg.trim()));
       info.append('<br>');
       if (email.trim()) {
-        info.append($('<span>').addClass('speciality').append($('<b>').text('Email: '), document.createTextNode(' ' + email.trim())));
+        info.append($('<span>').addClass('speciality').text('Email: ' + email.trim()));
       }
 
       person.append(imageWrap, info);
