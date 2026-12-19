@@ -1012,75 +1012,80 @@ General Section
 Notice Board            
 -----------------------------------------*/
 .notice-section {
-  background: url(../images/newnotice.jpeg) no-repeat #2e3192;
-  height: 106px;
+  display: grid;
+  grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1.3fr) minmax(110px, 0.7fr) minmax(0, 1.3fr);
+  align-items: stretch;
+  width: 100%;
+  min-height: 106px;
+  height: auto;
   padding: 0;
   overflow: hidden;
-  font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+  background: #2e3192 url("../images/newnotice.jpeg") center / cover no-repeat;
   color: #fff;
+  font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+}
+
+.notice-section > .NoticeBox2,
+.notice-section > .MidlinksOBox2,
+.notice-section > .YourSucces2 {
+  float: none;
   display: flex;
+  align-items: center;
+  width: auto;
+  min-width: 0;
+  min-height: 106px;
+  height: auto;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-right: 1px solid rgba(255,255,255,.72);
+}
+
+.notice-section > .NoticeBox2 {
   justify-content: center;
+  text-align: center;
+}
+
+.notice-section .NoticeBox2 h1 {
+  margin: 0;
+  font-size: 1.1rem !important;
+  line-height: 1.25;
 }
 
 .notice-section a {
-  text-decoration: none;
-  color: white;
-}
-
-.MidlinksOBox2 {
-  float: left;
-  border-right: 2px solid #ffffff;
-  width: 330px;
-  height: 106px !important;
-  height
-  /**/
-  :
-    /**/
-    110px !important;
-  font-size: 16px;
-  padding: 12px 0px;
-}
-
-.MidlinksOBox2 p {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 14px;
   color: #fff;
-  height: 103px;
-  overflow: hidden;
+  text-decoration: none;
 }
 
-.NoticeBox2 {
-  float: left;
-  width: 25%;
-  padding: 21px 0px 13px 10px;
-  background: none;
-  /* margin-left: 37px; */
+.notice-section a:hover,
+.notice-section a:focus-visible {
+  text-decoration: underline;
 }
 
-.NoticeBox2 {
-  float: left;
-  width: 25%;
-  padding: 21px 0px 13px 10px;
-  background: none;
-  /* margin-left: 37px; */
+.notice-list {
+  width: 100%;
+  max-height: 82px;
+  overflow-y: auto;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.YourSucces2 {
-  float: left;
-  width: 310px;
-  height: 106px;
-  height
-  /**/
-  :
-    /**/
-    82px;
-  padding: 12px 0px 0px 0px;
-  font-size: 16px;
+.notice-list li {
+  padding: 5px 0;
+  border-bottom: 1px dotted rgba(255,255,255,.58);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.notice-list li:last-child {
+  border-bottom: 0;
 }
 
 .clr {
   clear: both;
 }
+
 
 
 /* Mobile layout fixes: keep the notice board readable without horizontal clipping. */
@@ -1551,25 +1556,24 @@ OUR RECRUITER
 
 /* Announcement bar */
 .announcement-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  height: 50px;
-  line-height: 50px;
+  min-height: 50px;
+  height: auto;
+  box-sizing: border-box;
+  padding: 12px 16px;
   background-color: #2e3192;
   color: #fff;
   text-align: center;
-  font-size: 18px;
-  animation: scroll 20s linear infinite;
+  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  animation: none;
+  transform: none;
 }
-
-@keyframes scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-100%);
-  }
-}
-
 
 /* Footer layout correction: remove legacy oversized mobile spacing and keep
    contact actions and social links in the normal document flow. */
@@ -1851,4 +1855,49 @@ OUR RECRUITER
   font-weight: 600;
   line-height: 1.35;
   text-align: center;
+}
+
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .notice-section {
+    grid-template-columns: minmax(105px, 0.42fr) minmax(0, 1fr);
+  }
+
+  .notice-section > .NoticeBox2,
+  .notice-section > .MidlinksOBox2,
+  .notice-section > .YourSucces2 {
+    min-height: 90px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .notice-section {
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+    background-size: cover;
+  }
+
+  .notice-section > .NoticeBox2,
+  .notice-section > .MidlinksOBox2,
+  .notice-section > .YourSucces2 {
+    width: 100%;
+    min-height: 0;
+    padding: 12px 16px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255,255,255,.45);
+  }
+
+  .notice-section .NoticeBox2 h1 {
+    font-size: 1.1rem !important;
+  }
+
+  .notice-list {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .notice-list li {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
 }
