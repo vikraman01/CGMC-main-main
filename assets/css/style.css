@@ -1829,3 +1829,22 @@ OUR RECRUITER
     row-gap: 0.75rem;
   }
 }
+
+
+/* Neutral placeholder where a staff portrait has not been supplied. */
+.photo-unavailable {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 50%;
+  background: #eef1f5;
+  color: #5b6570;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+}
