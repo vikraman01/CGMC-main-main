@@ -96,6 +96,7 @@
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#main_nav"
+          aria-controls="main_nav"
           aria-expanded="false"
           aria-label="Toggle navigation"
         >
@@ -465,7 +466,7 @@
           data-bs-target="#demo"
           data-bs-slide="prev"
         >
-          <span class="carousel-control-prev-icon bg-dark"></span>
+          <span class="carousel-control-prev-icon bg-dark" aria-hidden="true"></span>
         </button>
         <button
           class="carousel-control-next"
@@ -474,7 +475,7 @@
           data-bs-target="#demo"
           data-bs-slide="next"
         >
-          <span class="carousel-control-next-icon bg-dark"></span>
+          <span class="carousel-control-next-icon bg-dark" aria-hidden="true"></span>
         </button>
       </div>
     </section>
@@ -749,7 +750,7 @@
     >
       <div class="container py-5">
         <div class="row g-5">
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-lg-4">
             <img
               src="assets/images/cgmcico.png"
               alt="CGMC icon"
@@ -761,15 +762,12 @@
             >
               Government medical College and Hospital Cuddalore district
             </h5>
-            <a
-              ><i class="fa fa-map-marker-alt me-1"></i>ANNAMALAI NAGAR,
-              CHIDAMBARAM - 608002</a
-            >
+            <a href="https://www.google.com/maps/search/?api=1&query=Annamalai+Nagar%2C+Chidambaram+608002" target="_blank" rel="noopener noreferrer"><i class="fa fa-map-marker-alt me-1"></i>ANNAMALAI NAGAR, CHIDAMBARAM - 608002</a>
             <br />
             <a href="mailto:deanrmmc@gmail.com"><i class="fa fa-envelope me-3"></i>deanrmmc@gmail.com</a> <br />
             <br />
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-lg-4">
             <a href="index.html">
               <h5 class="text-white mb-4">Home</h5>
             </a>
@@ -778,7 +776,6 @@
               >Downloads</a
             >
           </div>
-          <div class="col-md-6 col-lg-3"></div>
           <div class="col-md-6 col-lg-3 footer-contact-column">
             <h5 class="text-white mb-4">Get in Touch</h5>
             <div class="footer-actions">
