@@ -677,7 +677,7 @@ General Section
   text-decoration: none;
 }
 
-@import url("https://fonts.googleapis.com/css?family=Amatic+SC");
+/* Optional font import removed; page typography is loaded in each HTML head. */
 
 .button_container-f {
   position: absolute;
@@ -1052,7 +1052,7 @@ Notice Board
   float: left;
   width: 25%;
   padding: 21px 0px 13px 10px;
-  background: url(../images/notice.png) no-repeat center 5px;
+  background: none;
   /* margin-left: 37px; */
 }
 
@@ -1060,7 +1060,7 @@ Notice Board
   float: left;
   width: 25%;
   padding: 21px 0px 13px 10px;
-  background: url(../images/notice.png) no-repeat center 5px;
+  background: none;
   /* margin-left: 37px; */
 }
 
