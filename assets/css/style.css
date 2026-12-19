@@ -232,7 +232,8 @@ General Section
   text-decoration: none;
 }
 
-#genre-1 {
+#genre-1,
+#genre-1-admin {
   text-align: center;
   padding: 5% 0;
   font-size: 1rem;
@@ -1814,13 +1815,16 @@ OUR RECRUITER
   .features-text,
   .features-image,
   .features-image #genre-1,
-  .features-image #genre-1 > .container {
+  .features-image #genre-1-admin,
+  .features-image #genre-1 > .container,
+  .features-image #genre-1-admin > .container {
     width: 100%;
     max-width: 100%;
     min-width: 0;
   }
 
-  .features-image #genre-1 {
+  .features-image #genre-1,
+  .features-image #genre-1-admin {
     padding: 1rem 0;
   }
 
