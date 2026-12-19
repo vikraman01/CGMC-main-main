@@ -31,12 +31,6 @@
       rel="stylesheet"
       href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
     />
-    <link rel="stylesheet" href="assets/vendor/aos/aos.css" />
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@3.6.12/dist/css/splide.min.css"
-    />
     <link
       rel="stylesheet"
       href="https://use.fontawesome.com/releases/v5.8.2/css/all.css"
@@ -58,14 +52,6 @@
     />
 
     <!-- Icon Font Stylesheet -->
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
-      rel="stylesheet"
-    />
 
     <!-- cgmcico -->
     <link rel="icon" type="image/x-icon" href="assets/images/cgmcico.png" />
@@ -460,14 +446,14 @@
           <div class="carousel-item active">
             <img
               src="assets/images/hosp.jpeg"
-              alt="slider image"
+              alt="College campus and hospital building"
               class="disp d-block img-fluid"
             />
           </div>
           <div class="carousel-item">
             <img
               src="assets/images/slider/cgmcnew.png"
-              alt="slider image"
+              alt="College campus and hospital building"
               class="disp d-block img-fluid"
             />
           </div>
@@ -475,6 +461,7 @@
         <button
           class="carousel-control-prev"
           type="button"
+          aria-label="Previous slide"
           data-bs-target="#demo"
           data-bs-slide="prev"
         >
@@ -483,6 +470,7 @@
         <button
           class="carousel-control-next"
           type="button"
+          aria-label="Next slide"
           data-bs-target="#demo"
           data-bs-slide="next"
         >
@@ -494,7 +482,8 @@
     <div class="announcement-bar">
       KINDLY USE UPDATED CONTACT INFORMATION FOR FURTHER ENQUIRIES.
     </div>
-<!-- ======= Start Section 2  ======= -->
+    
+    <!-- ======= Start Section 2  ======= -->
     <section class="features-grid">
       <article class="features-group">
         <div class="features-text">
@@ -651,9 +640,8 @@
       </article>
 
       <!-- ======= end Section 2  ======== -->
-      <!-- About and desk cards section ends here. -->
-    </section>
-    <!-- ======= end Section 3 ========= -->
+      </section>
+
     <!-- ======= Start Section 4 ======= -->
     <section class="container">
       <div class="notice-section">
@@ -674,33 +662,13 @@
           <br />
         </div>
 
-        <style type="text/css">
-          .MidlinksOBox2 ul li {
-            border-bottom: 1px dotted rgba(255, 255, 255, 0.58);
-            padding: 10px 0;
-          }
-        </style>
         <div class="MidlinksOBox2">
-          <p>
-            <marquee
-              direction="up"
-              height="86"
-              scrollamount="2"
-              onmouseover="this.stop()"
-              onmouseout="this.start()"
-              scrolldelay="5"
-            >
-              <ul>
-                <!-- Here you can add Notice -->
-
-                <li><strong>OPD Duty Roster – 16.12.2026:</strong> <a href="opd-duty-roster.html">View department-wise OPD and duty details</a>.</li>
-                <li>BPT, BOT, MPT course for academic year commencing from 30-10-2026.</li>
-                <li>Diploma in Nursing course commencing from 21-10-2026.</li>
-              </ul>
-            </marquee>
-          </p>
+          <ul class="notice-list" aria-label="Latest notices">
+            <li><strong>OPD Duty Roster – 19.12.2026:</strong> <a href="opd-duty-roster.html">View department-wise OPD and duty details</a>.</li>
+            <li>For current course and admission details, <a href="contact.html">contact the college office</a>.</li>
+          </ul>
         </div>
-        <div class="NoticeBox2">
+       <div class="NoticeBox2">
           <h1
             style="
               font-size: 25px;
@@ -717,30 +685,13 @@
           <br />
         </div>
 
-        <style type="text/css">
-          .YourSucces2 ul li {
-            border-bottom: 1px dotted rgba(255, 255, 255, 0.58);
-            padding: 10px 0;
-          }
-        </style>
         <div class="YourSucces2">
-          <p>
-            <marquee
-              direction="up"
-              height="86"
-              scrollamount="2"
-              onmouseover="this.stop()"
-              onmouseout="this.start()"
-              scrolldelay="90"
-            >
-              <ul>
-                <li><a href="events.html">AIDS Awareness Programme – 16 December 2026</a></li>
-                <li><a href="academic_activities.html">Academic Activities</a></li>
-              </ul>
-            </marquee>
-          </p>
+          <ul class="notice-list" aria-label="News and events">
+            <li><a href="events.html">AIDS Awareness Programme – 16 December 2026</a></li>
+            <li><a href="academic_activities.html">Academic Activities</a></li>
+          </ul>
         </div>
-        <div class="clr"></div>
+       <div class="clr"></div>
       </div>
     </section>
     <!-- ======= end Section 4  ======== -->
@@ -793,8 +744,7 @@
 
     <!-- ======= Start Footer Section ======= -->
     <div
-      class="container-fluid text-light footer pt-5 wow fadeIn"
-      data-wow-delay="0.1s"
+      class="container-fluid text-light footer pt-5"
       style="background-color: #2e3192"
     >
       <div class="container py-5">
@@ -858,225 +808,6 @@
               <div class="footer-menu">
                 Designed & Developed By :
                 <a class="border-bottom" href="index.html"> <b>cgmc </b></a>
-                ,
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- ======= end Footer Section ======= -->
-
-    <!-- Bootstrap 5 bundle (includes Popper); load only one version. -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/main.js"></script>
-  </body>
-</html>
-
-    <!-- ======= Start Section 4 ======= -->
-    <section class="container">
-      <div class="notice-section">
-        <div class="NoticeBox2">
-          <h1
-            style="
-              font-size: 25px;
-              color: #2c2cd8;
-              font-weight: bold;
-              font-family: &quot;Times New Roman&quot;, Times, serif;
-            "
-          >
-            <a href="opd-duty-roster.html">
-              NOTICE <br />
-              BOARD
-            </a>
-          </h1>
-          <br />
-        </div>
-
-        <style type="text/css">
-          .MidlinksOBox2 ul li {
-            border-bottom: 1px dotted rgba(255, 255, 255, 0.58);
-            padding: 10px 0;
-          }
-        </style>
-        <div class="MidlinksOBox2">
-          <p>
-            <marquee
-              direction="up"
-              height="86"
-              scrollamount="2"
-              onmouseover="this.stop()"
-              onmouseout="this.start()"
-              scrolldelay="5"
-            >
-              <ul>
-                <!-- Here you can add Notice -->
-
-                <li><strong>OPD Duty Roster – 16.12.2026:</strong> <a href="opd-duty-roster.html">View department-wise OPD and duty details</a>.</li>
-                <li>BPT, BOT, MPT course for academic year commencing from 30-10-2026.</li>
-                <li>Diploma in Nursing course commencing from 21-10-2026.</li>
-              </ul>
-            </marquee>
-          </p>
-        </div>
-        <div class="NoticeBox2">
-          <h1
-            style="
-              font-size: 25px;
-              color: #d6d6e9;
-              font-weight: bold;
-              font-family: &quot;Times New Roman&quot;, Times, serif;
-            "
-          >
-            <a href="events.html"
-              >NEWS &amp;<br />
-              EVENTS</a
-            >
-          </h1>
-          <br />
-        </div>
-
-        <style type="text/css">
-          .YourSucces2 ul li {
-            border-bottom: 1px dotted rgba(255, 255, 255, 0.58);
-            padding: 10px 0;
-          }
-        </style>
-        <div class="YourSucces2">
-          <p>
-            <marquee
-              direction="up"
-              height="86"
-              scrollamount="2"
-              onmouseover="this.stop()"
-              onmouseout="this.start()"
-              scrolldelay="90"
-            >
-              <ul>
-                <li><a href="events.html">AIDS Awareness Programme – 16 December 2026</a></li>
-                <li><a href="academic_activities.html">Academic Activities</a></li>
-              </ul>
-            </marquee>
-          </p>
-        </div>
-        <div class="clr"></div>
-      </div>
-    </section>
-    <!-- ======= end Section 4  ======== -->
-    <!-- ======= Start Section 5 ======= -->
-    <section id="genre">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="genre-card cards">
-              <a class="genre-link" href="page_Under_Construction.html"
-                ><img
-                  class="genre-img img-fluid"
-                  src="assets/images/cgmcico1.png"
-                  alt="CGMC icon"
-                />
-                <h3>Download Brochure</h3>
-              </a>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="genre-card cards">
-              <a
-                class="genre-link"
-                href="https://antiragging.in/affidavit_affiliated_form.php"
-                ><img
-                  class="genre-img img-fluid"
-                  src="assets/images/anti-ragging.png"
-                  alt="Anti Ragging"
-                />
-                <h3>ANTI RAGGING</h3>
-              </a>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="genre-card cards">
-              <a class="genre-link" href="ethicalcommitee.html"
-                ><img
-                  class="genre-img img-fluid"
-                  src="assets/images/cgmcico1.png"
-                  alt="Anti Ragging"
-                />
-                <h3>INSTITUTIONAL HUMAN ETHICAL COMMITEE</h3>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ======= end Section 5  ============= -->
-
-    <!-- ======= Start Footer Section ======= -->
-    <div
-      class="container-fluid text-light footer pt-5 wow fadeIn"
-      data-wow-delay="0.1s"
-      style="background-color: #2e3192"
-    >
-      <div class="container py-5">
-        <div class="row g-5">
-          <div class="col-md-6 col-lg-3">
-            <img
-              src="assets/images/cgmcico.png"
-              alt="CGMC icon"
-              class="img-fluid footer-logo"
-            />
-            <h5
-              class="text-white mb-4"
-              style="word-spacing: 5px; letter-spacing: 1px"
-            >
-              Government medical College and Hospital Cuddalore district
-            </h5>
-            <a
-              ><i class="fa fa-map-marker-alt me-1"></i>ANNAMALAI NAGAR,
-              CHIDAMBARAM - 608002</a
-            >
-            <br />
-            <a><i class="fa fa-envelope me-3"></i>deanrmmc@gmail.com</a> <br />
-            <br />
-          </div>
-          <div class="col-md-6 col-lg-3">
-            <a href="index.html">
-              <h5 class="text-white mb-4">Home</h5>
-            </a>
-            <a class="btn btn-link" href="index.html">About College</a>
-            <a class="btn btn-link" href="page_Under_Construction.html"
-              >Downloads</a
-            >
-          </div>
-          <div class="col-md-6 col-lg-3"></div>
-          <div class="col-md-6 col-lg-3 footer-contact-column">
-            <h5 class="text-white mb-4">Get in Touch</h5>
-            <div class="footer-actions">
-              <a class="footer-action" href="contact.html">
-                Contact Us <i class="bi bi-send-check-fill" aria-hidden="true"></i>
-              </a>
-              <a class="footer-action" href="https://forms.gle/DNmtYv1Z3Ckwwxpx6" target="_blank" rel="noopener noreferrer">
-                Feedback <i class="bi bi-chat-left-quote-fill" aria-hidden="true"></i>
-              </a>
-              <a class="footer-action" href="contact.html">
-                Admission Enquiry
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="container">
-        <div class="copyright">
-          <div class="row">
-            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-              &copy;
-              <a class="border-bottom" href="#"
-                >Copyright 2026 Government medical College and Hospital Cuddalore district </a
-              >, All Right Reserved.
-            </div>
-            <div class="col-md-6 text-center text-md-end">
-              <div class="footer-menu">
-                Designed & Developed By :
-                <a class="border-bottom" href="https://cgtud"> <b>cgmc </b></a>
                 ,
               </div>
             </div>
