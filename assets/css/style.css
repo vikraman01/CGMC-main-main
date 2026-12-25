@@ -2007,3 +2007,38 @@ OUR RECRUITER
     transition: none;
   }
 }
+
+
+/* Reliable footer CTA diagonal accent: visible at rest, fills on interaction. */
+.footer.cgmc-standard-footer .footer-actions .footer-action {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action::before {
+  content: "" !important;
+  position: absolute !important;
+  z-index: 0 !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background: #a17cff !important;
+  transform: none !important;
+  clip-path: polygon(0 0, 0 100%, 27% 100%) !important;
+  transition: clip-path 480ms cubic-bezier(.22,.61,.36,1) !important;
+  pointer-events: none !important;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action:hover::before,
+.footer.cgmc-standard-footer .footer-actions .footer-action:focus::before,
+.footer.cgmc-standard-footer .footer-actions .footer-action:active::before {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%) !important;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action .footer-action-label {
+  position: relative !important;
+  z-index: 1 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer.cgmc-standard-footer .footer-actions .footer-action::before {
+    transition: none !important;
+  }
+}
