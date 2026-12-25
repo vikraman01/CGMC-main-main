@@ -1,11 +1,26 @@
 {
   "schemaVersion": 1,
   "categories": [
-    { "id": "academic", "name": "Academic Activities" },
-    { "id": "cultural", "name": "Cultural Activities" },
-    { "id": "sports", "name": "Sports Activities" },
-    { "id": "college-functions", "name": "College Functions" },
-    { "id": "health-awareness", "name": "Health Awareness & Outreach" }
+    {
+      "id": "academic",
+      "name": "Academic Activities"
+    },
+    {
+      "id": "cultural",
+      "name": "Cultural Activities"
+    },
+    {
+      "id": "sports",
+      "name": "Sports Activities"
+    },
+    {
+      "id": "college-functions",
+      "name": "College Functions"
+    },
+    {
+      "id": "health-awareness",
+      "name": "Health Awareness & Outreach"
+    }
   ],
   "events": [
     {
@@ -23,7 +38,232 @@
         "url": "https://www.instagram.com/reel/Dg-DVETgzDL/?hvrq=MTQyc2Vlb3RrbWc5OA=="
       },
       "featured": true,
-      "keywords": ["HIV", "AIDS", "awareness", "health"]
+      "keywords": [
+        "HIV",
+        "AIDS",
+        "awareness",
+        "health"
+      ]
+    },
+    {
+      "id": "prem-academic-activity",
+      "title": "PREM",
+      "category": "academic",
+      "date": "",
+      "department": "",
+      "venue": "",
+      "description": "Photographs from the PREM activity shown on the former Academic Activities page.",
+      "coverImage": "assets/images/PREM.jpeg",
+      "photos": [
+        {
+          "src": "assets/images/PREM.jpeg",
+          "alt": "PREM activity photograph 1",
+          "caption": "PREM"
+        },
+        {
+          "src": "assets/images/PREM1.jpeg",
+          "alt": "PREM activity photograph 2",
+          "caption": "PREM"
+        }
+      ],
+      "keywords": [
+        "PREM",
+        "academic activity"
+      ]
+    },
+    {
+      "id": "taei-awareness-programme",
+      "title": "TAEI Awareness Programme",
+      "category": "academic",
+      "date": "",
+      "department": "",
+      "venue": "",
+      "description": "Photographs from the TAEI awareness programme.",
+      "coverImage": "assets/images/taei.jpeg",
+      "photos": [
+        {
+          "src": "assets/images/taei.jpeg",
+          "alt": "TAEI awareness programme photograph 1",
+          "caption": "TAEI awareness programme"
+        },
+        {
+          "src": "assets/images/taei1.jpeg",
+          "alt": "TAEI awareness programme photograph 2",
+          "caption": "TAEI awareness programme"
+        }
+      ],
+      "keywords": [
+        "TAEI",
+        "awareness",
+        "academic"
+      ]
+    },
+    {
+      "id": "students-council-inauguration",
+      "title": "Students Council Inauguration",
+      "category": "academic",
+      "date": "",
+      "department": "",
+      "venue": "",
+      "description": "Photograph from the Students Council inauguration.",
+      "coverImage": "assets/images/studcou.jpeg",
+      "photos": [
+        {
+          "src": "assets/images/studcou.jpeg",
+          "alt": "Students Council inauguration",
+          "caption": "Students Council inauguration"
+        }
+      ],
+      "keywords": [
+        "students council",
+        "inauguration"
+      ]
+    },
+    {
+      "id": "pongal-celebration",
+      "title": "Pongal Celebration",
+      "category": "cultural",
+      "date": "",
+      "department": "",
+      "venue": "",
+      "description": "Photographs from the college Pongal celebration. The complete photo set from the linked Pongal gallery is included here.",
+      "coverImage": "assets/images/pongal.jpeg",
+      "photos": [
+        {
+          "src": "assets/images/pongal5.jpeg",
+          "alt": "Pongal celebration photograph 1",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal6.jpeg",
+          "alt": "Pongal celebration photograph 2",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongall.JPG",
+          "alt": "Pongal celebration photograph 3",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal8.jpeg",
+          "alt": "Pongal celebration photograph 4",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal1.jpeg",
+          "alt": "Pongal celebration photograph 5",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal.jpeg",
+          "alt": "Pongal celebration photograph 6",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongall1.JPG",
+          "alt": "Pongal celebration photograph 7",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongall2.JPG",
+          "alt": "Pongal celebration photograph 8",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal4.jpeg",
+          "alt": "Pongal celebration photograph 9",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal9.JPG",
+          "alt": "Pongal celebration photograph 10",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongall3.JPG",
+          "alt": "Pongal celebration photograph 11",
+          "caption": "Pongal Celebration"
+        },
+        {
+          "src": "assets/images/pongal11.JPG",
+          "alt": "Pongal celebration photograph 12",
+          "caption": "Pongal Celebration"
+        }
+      ],
+      "keywords": [
+        "Pongal",
+        "festival",
+        "cultural"
+      ]
+    },
+    {
+      "id": "krm-premier-league",
+      "title": "KRM Premier League",
+      "category": "cultural",
+      "date": "",
+      "department": "",
+      "venue": "",
+      "description": "Photograph displayed for the KRM Premier League on the former Cultural Activities page.",
+      "coverImage": "assets/images/kpl.jpeg",
+      "photos": [
+        {
+          "src": "assets/images/kpl.jpeg",
+          "alt": "KRM Premier League event photograph",
+          "caption": "KRM Premier League"
+        }
+      ],
+      "keywords": [
+        "KRM",
+        "Premier League"
+      ]
+    },
+    {
+      "id": "football-achievements",
+      "title": "Football Achievements",
+      "category": "sports",
+      "date": "",
+      "department": "",
+      "venue": "",
+      "description": "Achievements recorded on the former Sports Activities page: Pondicherry Institute of Medical Sciences (2017) – Winners; Government Viluppuram Medical College Hospital (2017) – Winners; Velammal Hospital and Medical College (2018) – Runners-up; Melmaruvathur Adhiparasakthi Institute of Medical Sciences and Research (2022) – Runners-up.",
+      "coverImage": "assets/images/foot1.jpeg",
+      "photos": [
+        {
+          "src": "assets/images/foot1.jpeg",
+          "alt": "Football achievement photograph 1",
+          "caption": "Football achievements"
+        },
+        {
+          "src": "assets/images/foot2.jpeg",
+          "alt": "Football achievement photograph 2",
+          "caption": "Football achievements"
+        },
+        {
+          "src": "assets/images/foot3.jpeg",
+          "alt": "Football achievement photograph 3",
+          "caption": "Football achievements"
+        },
+        {
+          "src": "assets/images/foot4.jpeg",
+          "alt": "Football achievement photograph 4",
+          "caption": "Football achievements"
+        },
+        {
+          "src": "assets/images/foot6.jpeg",
+          "alt": "Football achievement photograph 5",
+          "caption": "Football achievements"
+        },
+        {
+          "src": "assets/images/foot7.jpeg",
+          "alt": "Football achievement photograph 6",
+          "caption": "Football achievements"
+        }
+      ],
+      "keywords": [
+        "football",
+        "winners",
+        "runners-up",
+        "sports"
+      ]
     }
   ]
 }
