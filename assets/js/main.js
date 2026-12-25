@@ -34,9 +34,9 @@
           '<div class="col-md-6 col-lg-4 footer-contact-column">' +
             '<h5 class="text-white mb-4">Get in Touch</h5>' +
             '<div class="footer-actions">' +
-              '<a class="footer-action" href="contact.html">Contact Us <i class="bi bi-send-check-fill" aria-hidden="true"></i></a>' +
-              '<a class="footer-action" href="' + FEEDBACK_URL + '" target="_blank" rel="noopener noreferrer">Feedback <i class="bi bi-chat-left-quote-fill" aria-hidden="true"></i></a>' +
-              '<a class="footer-action" href="contact.html">Admission Enquiry</a>' +
+              '<a class="footer-action" href="contact.html"><span class="footer-action-label">Contact Us <i class="bi bi-send-check-fill" aria-hidden="true"></i></span></a>' +
+              '<a class="footer-action" href="' + FEEDBACK_URL + '" target="_blank" rel="noopener noreferrer"><span class="footer-action-label">Feedback <i class="bi bi-chat-left-quote-fill" aria-hidden="true"></i></span></a>' +
+              '<a class="footer-action" href="contact.html"><span class="footer-action-label">Admission Enquiry</span></a>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -117,10 +117,12 @@
       '.cgmc-standard-footer .footer-logo{display:block;width:88px;max-height:88px;object-fit:contain;margin:0 0 18px;}' +
       '.cgmc-standard-footer .footer-explore-column .btn.btn-link{display:block;width:max-content;max-width:100%;margin:0 0 12px;padding:0;color:#fff;text-align:left;white-space:normal;}' +
       '.cgmc-standard-footer .footer-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;width:100%;}' +
-      '.cgmc-standard-footer .footer-action{position:relative;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:min(100%,280px);min-height:50px;padding:12px 18px;border:0;border-radius:2px;overflow:hidden;background:#282b87;box-shadow:0 6px 16px rgba(0,0,0,.24);color:#fff!important;font-size:15px;font-weight:700;line-height:1.35;text-align:center;text-transform:uppercase;text-decoration:none;white-space:normal;overflow-wrap:anywhere;}' +
-      '.cgmc-standard-footer .footer-action:before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:#a17cff;transition:width .2s ease;}' +
-      '.cgmc-standard-footer .footer-action:hover,.cgmc-standard-footer .footer-action:focus-visible{background:#242675;color:#fff!important;text-decoration:none;}' +
-      '.cgmc-standard-footer .footer-action:hover:before,.cgmc-standard-footer .footer-action:focus-visible:before{width:12px;}' +
+      '.cgmc-standard-footer .footer-action{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:min(100%,280px);min-height:50px;padding:12px 18px;border:0;border-radius:2px;overflow:hidden;background:#282b87;box-shadow:0 6px 16px rgba(0,0,0,.24);color:#fff!important;font-size:15px;font-weight:700;line-height:1.35;text-align:center;text-transform:uppercase;text-decoration:none;white-space:normal;overflow-wrap:anywhere;}' +
+      '.cgmc-standard-footer .footer-action:before{content:"";position:absolute;z-index:0;inset:0;background:#a17cff;clip-path:polygon(0 46%,0 100%,18% 100%);transition:clip-path .48s cubic-bezier(.22,.61,.36,1);pointer-events:none;}' +
+      '.cgmc-standard-footer .footer-action-label{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;}' +
+      '.cgmc-standard-footer .footer-action:hover,.cgmc-standard-footer .footer-action:focus,.cgmc-standard-footer .footer-action:active{background:#282b87;color:#fff!important;text-decoration:none;}' +
+      '.cgmc-standard-footer .footer-action:hover:before,.cgmc-standard-footer .footer-action:focus:before,.cgmc-standard-footer .footer-action:active:before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);}' +
+      '.cgmc-standard-footer .footer-action:focus-visible{outline:2px solid #fff;outline-offset:3px;}' +
       '#college-social-footer{width:100%;box-sizing:border-box;padding:25px 16px;background:#102f43;color:#fff;text-align:center;}' +
       '#college-social-footer .college-social-inner{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;}' +
       '#college-social-footer .college-social-heading{flex:0 0 100%;display:block;margin:0 0 5px;color:#fff;font-size:1.12rem;font-weight:700;}' +
