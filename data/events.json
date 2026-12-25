@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "id": "academic", "name": "Academic Activities" },
+    { "id": "cultural", "name": "Cultural Activities" },
+    { "id": "sports", "name": "Sports Activities" },
+    { "id": "college-functions", "name": "College Functions" },
+    { "id": "health-awareness", "name": "Health Awareness & Outreach" }
+  ],
+  "events": [
+    {
+      "id": "aids-awareness-programme-2026",
+      "title": "AIDS Awareness Programme",
+      "category": "health-awareness",
+      "date": "2026-12-16",
+      "department": "",
+      "venue": "",
+      "description": "An AIDS awareness programme was conducted on 16 December 2026 to promote awareness about HIV/AIDS, encourage informed understanding, and reinforce the importance of prevention and access to appropriate testing and care.",
+      "coverImage": "",
+      "photos": [],
+      "externalLink": {
+        "label": "Watch Instagram Reel",
+        "url": "https://www.instagram.com/reel/Dg-DVETgzDL/?hvrq=MTQyc2Vlb3RrbWc5OA=="
+      },
+      "featured": true,
+      "keywords": ["HIV", "AIDS", "awareness", "health"]
+    }
+  ]
+}
