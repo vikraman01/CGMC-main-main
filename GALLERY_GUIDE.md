@@ -1,6 +1,6 @@
 # CGMC Events & Photo Gallery
 
-The Events page is a static GitHub Pages feature. It reads event details from `data/events.json` and loads photographs directly from the repository.
+The Events page is a static GitHub Pages feature. It reads event details from `data/events.json` and loads photographs directly from the repository. The photographs migrated from the retired Campus Life pages remain in `assets/images/`; the JSON points directly to those existing files, so they are not duplicated. New event photographs can be placed in the matching `photos/` category folders.
 
 ## Add photographs
 
