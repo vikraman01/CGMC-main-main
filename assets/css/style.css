@@ -1945,3 +1945,65 @@ OUR RECRUITER
     transition: none;
   }
 }
+
+
+/* Match the original diagonal footer-button sweep shown in the reference recording. */
+.footer.cgmc-standard-footer .footer-actions {
+  align-items: flex-start !important;
+  gap: 14px;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action {
+  width: min(100%, 280px);
+  min-height: 58px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 0;
+  right: auto;
+  bottom: auto;
+  inset: auto;
+  width: 140%;
+  height: 490%;
+  background: #a17cff;
+  clip-path: none !important;
+  transform: translateX(-98%) translateY(-25%) rotate(40deg);
+  transform-origin: center;
+  transition: all .5s ease-in-out;
+  pointer-events: none;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action:nth-child(2)::before {
+  width: 130%;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action:nth-child(3)::before {
+  width: 126%;
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action:hover::before,
+.footer.cgmc-standard-footer .footer-actions .footer-action:focus::before,
+.footer.cgmc-standard-footer .footer-actions .footer-action:active::before {
+  transform: translateX(-9%) translateY(-25%) rotate(45deg);
+}
+.footer.cgmc-standard-footer .footer-actions .footer-action .footer-action-label {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 767.98px) {
+  .footer.cgmc-standard-footer .footer-actions {
+    align-items: flex-start !important;
+    gap: 12px;
+  }
+  .footer.cgmc-standard-footer .footer-actions .footer-action {
+    width: min(100%, 250px);
+    min-height: 58px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer.cgmc-standard-footer .footer-actions .footer-action::before {
+    transition: none;
+  }
+}
