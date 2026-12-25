@@ -1,0 +1,100 @@
+name: Import event gallery photographs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "gallery-import-trigger.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract and validate photographs
+        run: |
+          python - <<'PY'
+          import json, zipfile, shutil
+          from pathlib import Path
+
+          archive = Path("CGMC_event_gallery_import.zip")
+          if not archive.exists():
+              raise SystemExit("Expected root ZIP archive was not found.")
+
+          with zipfile.ZipFile(archive) as z:
+              bad = z.testzip()
+              if bad:
+                  raise SystemExit(f"Corrupt ZIP member: {bad}")
+              z.extractall(".gallery-import")
+
+          extracted = Path(".gallery-import")
+          source_assets = extracted / "assets" / "events"
+          manifest_path = extracted / "events-import.json"
+          if not source_assets.is_dir() or not manifest_path.is_file():
+              raise SystemExit("ZIP is missing assets/events or events-import.json.")
+
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          new_events = manifest.get("events", [])
+          if len(new_events) != 3:
+              raise SystemExit(f"Expected 3 event records, found {len(new_events)}.")
+
+          target_assets = Path("assets/events")
+          if target_assets.exists():
+              shutil.rmtree(target_assets)
+          shutil.copytree(source_assets, target_assets)
+
+          data_path = Path("data/events.json")
+          data = json.loads(data_path.read_text(encoding="utf-8"))
+          existing_ids = {event["id"] for event in data.get("events", [])}
+          added = 0
+
+          for event in new_events:
+              if event["id"] in existing_ids:
+                  continue
+              if event["category"] not in {c["id"] for c in data["categories"]}:
+                  raise SystemExit(f"Unknown event category: {event['category']}")
+              photos = event.get("photos", [])
+              if not photos:
+                  raise SystemExit(f"No photos listed for {event['id']}")
+              for photo in photos:
+                  image_path = Path(photo["src"])
+                  if not image_path.is_file():
+                      raise SystemExit(f"Missing image for {event['id']}: {image_path}")
+              event["coverImage"] = event.get("coverImage") or photos[0]["src"]
+              data["events"].append(event)
+              existing_ids.add(event["id"])
+              added += 1
+
+          data_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+          total = sum(len(event.get("photos", [])) for event in new_events)
+          print(f"Added {added} events with {total} photographs.")
+          print(f"Existing events preserved: {len(data['events']) - added}.")
+          PY
+
+      - name: Remove uploaded ZIP archives
+        run: |
+          rm -f CGMC_event_gallery_import.zip assets/events/CGMC_event_gallery_import.zip
+          rm -rf .gallery-import
+          git rm -f --ignore-unmatch CGMC_event_gallery_import.zip assets/events/CGMC_event_gallery_import.zip || true
+
+      - name: Commit imported event gallery
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/events data/events.json
+          if git diff --cached --quiet; then
+            echo "No gallery changes to commit."
+          else
+            git commit -m "Import academic, cultural and sports event photographs"
+            git push origin HEAD:main
+          fi
