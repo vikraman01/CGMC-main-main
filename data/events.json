@@ -264,6 +264,263 @@
         "runners-up",
         "sports"
       ]
+    },
+    {
+      "id": "sports-achievements-2026",
+      "title": "Sports Achievements – 2026",
+      "category": "sports",
+      "date": "",
+      "photos": [
+        {
+          "src": "assets/events/sports/sports-01.webp",
+          "alt": "🏆 Congratulations to the CUDDALORE THROWBALL TEAM for securing the RUNNER- 20261224 141619 0000",
+          "caption": "🏆 Congratulations to the CUDDALORE THROWBALL TEAM for securing the RUNNER- 20261224 141619 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-02.webp",
+          "alt": "Beige Aesthetic Photo Collage Portrait Instagram Post 20261224 141942 0000",
+          "caption": "Beige Aesthetic Photo Collage Portrait Instagram Post 20261224 141942 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-03.webp",
+          "alt": "🏆 Congratulations to the CUDDALORE VOLLEYBALL TEAM for securing the WINNER 20261224 142216 0000",
+          "caption": "🏆 Congratulations to the CUDDALORE VOLLEYBALL TEAM for securing the WINNER 20261224 142216 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-04.webp",
+          "alt": "AFFINITY'26( karpaga vinayaga institute of medical sciences) 20261224 154913 0000",
+          "caption": "AFFINITY'26( karpaga vinayaga institute of medical sciences) 20261224 154913 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-05.webp",
+          "alt": "Kryzonights football runners in odyssey 2026 20261224 144147 0000",
+          "caption": "Kryzonights football runners in odyssey 2026 20261224 144147 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-06.webp",
+          "alt": "Volleyball 6s+3s winners 🏆🥇 20261224 145054 0000",
+          "caption": "Volleyball 6s+3s winners 🏆🥇 20261224 145054 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-07.webp",
+          "alt": "SYMPULSE'26 ATHLETICS... 20261224 202427 0000",
+          "caption": "SYMPULSE'26 ATHLETICS... 20261224 202427 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-08.webp",
+          "alt": "Chess winners Xarkostormz '22 and Runners Dracoreigns 23 20261225 091138 0000",
+          "caption": "Chess winners Xarkostormz '22 and Runners Dracoreigns 23 20261225 091138 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-09.webp",
+          "alt": "Throwball Runners Xarkostormz in odyssey 2026 20261225 110156 0000",
+          "caption": "Throwball Runners Xarkostormz in odyssey 2026 20261225 110156 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-10.webp",
+          "alt": "Volleyball mens winners Rizenthrons in odyssey 2026 20261225 110328 0000",
+          "caption": "Volleyball mens winners Rizenthrons in odyssey 2026 20261225 110328 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-11.webp",
+          "alt": "Cricket girls runners Xarkotroms odyssey 2026 20261225 110438 0000",
+          "caption": "Cricket girls runners Xarkotroms odyssey 2026 20261225 110438 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-12.webp",
+          "alt": "Overall Athletics winners Xarkostormz in odyssey 2026 20261225 110619 0000",
+          "caption": "Overall Athletics winners Xarkostormz in odyssey 2026 20261225 110619 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-13.webp",
+          "alt": "Intracollege 20261225 112117 0000",
+          "caption": "Intracollege 20261225 112117 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-14.webp",
+          "alt": "Intracollege 20261225 112316 0000",
+          "caption": "Intracollege 20261225 112316 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-15.webp",
+          "alt": "Raizenthronez girls cricket winners in odyssey 2026 20261225 112527 0000",
+          "caption": "Raizenthronez girls cricket winners in odyssey 2026 20261225 112527 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-16.webp",
+          "alt": "Intracollege Long jump-Runner up 20261225 113016 0000",
+          "caption": "Intracollege Long jump-Runner up 20261225 113016 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-17.webp",
+          "alt": "Volleyball 3s mens winners and runners in odyssey 2026 20261225 113136 0000",
+          "caption": "Volleyball 3s mens winners and runners in odyssey 2026 20261225 113136 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-18.webp",
+          "alt": "Volleyball girls 6s winners Xarkostormz in odyssey 2026 20261225 113225 0000",
+          "caption": "Volleyball girls 6s winners Xarkostormz in odyssey 2026 20261225 113225 0000"
+        },
+        {
+          "src": "assets/events/sports/sports-19.webp",
+          "alt": "Badminton mens duo runners Xarkostormz '22 20261224 212046 0000",
+          "caption": "Badminton mens duo runners Xarkostormz '22 20261224 212046 0000"
+        }
+      ],
+      "coverImage": "assets/events/sports/sports-01.webp"
+    },
+    {
+      "id": "cultural-achievements-2026",
+      "title": "Cultural Achievements – 2026",
+      "category": "cultural",
+      "date": "",
+      "photos": [
+        {
+          "src": "assets/events/cultural/cultural-01.webp",
+          "alt": "Xarkostromz'22 duo singing runners🥈 20261225 112822 0000",
+          "caption": "Xarkostromz'22 duo singing runners🥈 20261225 112822 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-02.webp",
+          "alt": "Xarkostromz'22 adaptunes winner 🏆 20261224 144651 0000",
+          "caption": "Xarkostromz'22 adaptunes winner 🏆 20261224 144651 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-03.webp",
+          "alt": "Xarkostromz'22 replica winners🏆 20261224 145342 0000",
+          "caption": "Xarkostromz'22 replica winners🏆 20261224 145342 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-04.webp",
+          "alt": "Raizenthronez '24 ( 2024 batch ) Fashion parade runners 🥈 in Odyssey 2026 20261224 155331 0000",
+          "caption": "Raizenthronez '24 ( 2024 batch ) Fashion parade runners 🥈 in Odyssey 2026 20261224 155331 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-05.webp",
+          "alt": "Raizenthronez '24 ( 2024 batch ) Group dance winners 🏆 in Odyssey 2026 GCM 20261224 155615 0000",
+          "caption": "Raizenthronez '24 ( 2024 batch ) Group dance winners 🏆 in Odyssey 2026 GCM 20261224 155615 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-06.webp",
+          "alt": "Government Cuddalore medical college got runners 💥🏆in replica dance in Sr 20261224 155835 0000",
+          "caption": "Government Cuddalore medical college got runners 💥🏆in replica dance in Sr 20261224 155835 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-07.webp",
+          "alt": "Government Cuddalore government medical college runners 🏆💥in replica danc 20261224 160305 0000",
+          "caption": "Government Cuddalore government medical college runners 🏆💥in replica danc 20261224 160305 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-08.webp",
+          "alt": "Government Cuddalore medical college won 🥇 💥🏆in fashionparade in governm 20261224 160432 0000",
+          "caption": "Government Cuddalore medical college won 🥇 💥🏆in fashionparade in governm 20261224 160432 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-09.webp",
+          "alt": "Cuddalore government medical college winners🏆💥 in Replica Dance in govern 20261224 201051 0000",
+          "caption": "Cuddalore government medical college winners🏆💥 in Replica Dance in govern 20261224 201051 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-10.webp",
+          "alt": "Government Cuddalore medical college won 🏆 💥in replica dance in governmen 20261224 201243 0000",
+          "caption": "Government Cuddalore medical college won 🏆 💥in replica dance in governmen 20261224 201243 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-11.webp",
+          "alt": "Ezhil Joshua - CELESTIA '26 Solo Instruments Runner 20261224 203846 0000",
+          "caption": "Ezhil Joshua - CELESTIA '26 Solo Instruments Runner 20261224 203846 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-12.webp",
+          "alt": "Cresendo 2026 Duo singing winners and runners 20261224 211613 0000",
+          "caption": "Cresendo 2026 Duo singing winners and runners 20261224 211613 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-13.webp",
+          "alt": "Traditional dance winners Xarkostormz in odyssey 2026 20261224 211858 0000",
+          "caption": "Traditional dance winners Xarkostormz in odyssey 2026 20261224 211858 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-14.webp",
+          "alt": "Xarkostromz'22 fashion parade of winners 🏆 20261225 111035 0000",
+          "caption": "Xarkostromz'22 fashion parade of winners 🏆 20261225 111035 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-15.webp",
+          "alt": "Raizenthronez ' 24 Solo instrument winner 🏆 in Odyssey 2026... 20261225 112656 0000",
+          "caption": "Raizenthronez ' 24 Solo instrument winner 🏆 in Odyssey 2026... 20261225 112656 0000"
+        },
+        {
+          "src": "assets/events/cultural/cultural-16.webp",
+          "alt": "Raizenthronez 24 ( 2024 batch ) Traditional dance runners in Odyssey 2026 G 20261225 111412 0000",
+          "caption": "Raizenthronez 24 ( 2024 batch ) Traditional dance runners in Odyssey 2026 G 20261225 111412 0000"
+        }
+      ],
+      "coverImage": "assets/events/cultural/cultural-01.webp"
+    },
+    {
+      "id": "academic-achievements-2026",
+      "title": "Academic Achievements – 2026",
+      "category": "academic",
+      "date": "",
+      "photos": [
+        {
+          "src": "assets/events/academic/academic-01.webp",
+          "alt": "🔥💥 Abhishek jeyaraj, Melvin Silas , Abdul Hameed Won 1st prize in endocri 20261224 143227 0000",
+          "caption": "🔥💥 Abhishek jeyaraj, Melvin Silas , Abdul Hameed Won 1st prize in endocri 20261224 143227 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-02.webp",
+          "alt": "Kumaran of 2025 Batch 💫✨🔥 For Bagging 2nd Prize 🏆 in GENERAL MEDICINE 20261224 143811 0000",
+          "caption": "Kumaran of 2025 Batch 💫✨🔥 For Bagging 2nd Prize 🏆 in GENERAL MEDICINE 20261224 143811 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-03.webp",
+          "alt": "Congrats To Shalni J Mathiha Fazila, Dakshata S , Nandhakumar and Rohini 20261224 144508 0000",
+          "caption": "Congrats To Shalni J Mathiha Fazila, Dakshata S , Nandhakumar and Rohini 20261224 144508 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-04.webp",
+          "alt": "25 batch members winners in EQUINOX 2026 Stanley medical College 20261224 155117 0000",
+          "caption": "25 batch members winners in EQUINOX 2026 Stanley medical College 20261224 155117 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-05.webp",
+          "alt": "Abinesh S, Jayasathyan S and Nikitha Ranganathan from DRACOREIGNZ’23 have 20261224 160022 0000",
+          "caption": "Abinesh S, Jayasathyan S and Nikitha Ranganathan from DRACOREIGNZ’23 have 20261224 160022 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-06.webp",
+          "alt": "🎉🏆 CONGRATULATIONS To Naveen Kumar J & Akash S from DRACOREIGNZ '23 20261224 201530 0000",
+          "caption": "🎉🏆 CONGRATULATIONS To Naveen Kumar J & Akash S from DRACOREIGNZ '23 20261224 201530 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-07.webp",
+          "alt": "Congrats To Abhishek Jayaraj, Melvin Silas and Abdul Hameed Anna of XARK 20261224 201835 0000",
+          "caption": "Congrats To Abhishek Jayaraj, Melvin Silas and Abdul Hameed Anna of XARK 20261224 201835 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-08.webp",
+          "alt": "Abdul Hameed,Abhishek Jayaraj and Melvin Silas have won and secured the 1st 20261224 202634 0000",
+          "caption": "Abdul Hameed,Abhishek Jayaraj and Melvin Silas have won and secured the 1st 20261224 202634 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-09.webp",
+          "alt": "Gnanalakshmi , Musraf and Kumaran of 25' Batch 💥✨💫🔥 For Bagging 20261224 202920 0000",
+          "caption": "Gnanalakshmi , Musraf and Kumaran of 25' Batch 💥✨💫🔥 For Bagging 20261224 202920 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-10.webp",
+          "alt": "Congrats To Surya AE of DRACOREIGNZ 23' and Basil Mohammed and Tanesh Im 20261224 203644 0000",
+          "caption": "Congrats To Surya AE of DRACOREIGNZ 23' and Basil Mohammed and Tanesh Im 20261224 203644 0000"
+        },
+        {
+          "src": "assets/events/academic/academic-11.webp",
+          "alt": "Pediatrics quiz winners in CHARM. Chengalpattu medical College 20261224 204158 0000",
+          "caption": "Pediatrics quiz winners in CHARM. Chengalpattu medical College 20261224 204158 0000"
+        }
+      ],
+      "coverImage": "assets/events/academic/academic-01.webp"
     }
   ]
 }
