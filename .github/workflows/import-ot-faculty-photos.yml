@@ -1,0 +1,42 @@
+name: Import OT faculty photographs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ot-faculty-import-trigger.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  import-photos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract faculty photographs
+        run: |
+          set -euo pipefail
+          ARCHIVE="assets/images/ot-faculties/OT_faculty_photos_for_GitHub.zip"
+          test -f "$ARCHIVE"
+          mkdir -p assets/images/ot-faculty
+          unzip -t "$ARCHIVE"
+          unzip -jo "$ARCHIVE" 'assets/images/ot-faculty/*.jpeg' -d assets/images/ot-faculty
+          for file in dr-k-kalaichandran.jpeg mr-a-mohanraj.jpeg ms-i-thenmozhi.jpeg mr-s-shankar.jpeg ms-manoselvi.jpeg; do
+            test -s "assets/images/ot-faculty/$file"
+          done
+          rm -f "$ARCHIVE"
+          rmdir assets/images/ot-faculties 2>/dev/null || true
+
+      - name: Commit photographs and remove ZIP
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets/images/ot-faculty assets/images/ot-faculties
+          git commit -m "Add OT faculty photographs and remove upload archive"
+          git push origin HEAD:main
