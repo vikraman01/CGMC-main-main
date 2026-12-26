@@ -68,15 +68,15 @@ jobs:
               raise SystemExit("Could not locate the faculty/research sections.")
           faculty_section = page[faculty_start:research_start]
 
-          table_match = re.search(r'(<table\\b[^>]*>)([\\s\\S]*?)(</table>)', faculty_section, re.I)
+          table_match = re.search(r'(<table\b[^>]*>)([\s\S]*?)(</table>)', faculty_section, re.I)
           if not table_match:
               raise SystemExit("Faculty table was not found.")
           table_open, table_body, table_close = table_match.groups()
-          rows = re.findall(r'<tr\\b[\\s\\S]*?</tr>', table_body, re.I)
+          rows = re.findall(r'<tr\b[\s\S]*?</tr>', table_body, re.I)
           if len(rows) != 35:
               raise SystemExit(f"Expected 1 header + 34 faculty rows, found {len(rows)}.")
 
-          header = re.sub(r'</tr>\\s*$', '<th>Photo</th></tr>', rows[0], flags=re.I)
+          header = re.sub(r'</tr>\s*$', '<th>Photo</th></tr>', rows[0], flags=re.I)
           new_rows = [header]
           for index, record in enumerate(faculty, start=1):
               row = rows[index]
@@ -86,9 +86,9 @@ jobs:
                   f'alt="{html.escape(record["name"], quote=True)}" loading="lazy">'
                   '</td>'
               )
-              row = re.sub(r'</tr>\\s*$', photo_cell + '</tr>', row, count=1, flags=re.I)
+              row = re.sub(r'</tr>\s*$', photo_cell + '</tr>', row, count=1, flags=re.I)
               new_rows.append(row)
-          new_table = table_open + "\\n".join(new_rows) + table_close
+          new_table = table_open + "\n".join(new_rows) + table_close
           faculty_section = faculty_section[:table_match.start()] + new_table + faculty_section[table_match.end():]
           page = page[:faculty_start] + faculty_section + page[research_start:]
 
@@ -111,11 +111,11 @@ jobs:
                   )
               gallery_html.append('</div></div>')
           gallery_html.append('</section>')
-          gallery_markup = "\\n".join(gallery_html)
+          gallery_markup = "\n".join(gallery_html)
           if 'id="college-gallery"' in page:
               raise SystemExit("College gallery section already exists; refusing duplicate insertion.")
           research_start = page.find('<section class="mb-5" id="research">')
-          page = page[:research_start] + gallery_markup + "\\n" + page[research_start:]
+          page = page[:research_start] + gallery_markup + "\n" + page[research_start:]
 
           css = """
           <style id="nursing-college-photo-styles">
@@ -131,7 +131,7 @@ jobs:
           </style>
           """
           if "nursing-college-photo-styles" not in page:
-              page = page.replace("</head>", css + "\\n</head>", 1)
+              page = page.replace("</head>", css + "\n</head>", 1)
 
           page_path.write_text(page, encoding="utf-8")
           print(f"Installed {len(faculty)} faculty portraits and "
