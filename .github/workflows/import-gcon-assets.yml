@@ -1,0 +1,151 @@
+name: Import Government College of Nursing assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "GCON_nursing_college_assets.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  import-gcon-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate and install nursing college photographs
+        run: |
+          set -euo pipefail
+          ZIP="GCON_nursing_college_assets.zip"
+          test -s "$ZIP"
+          unzip -t "$ZIP"
+          mkdir -p .gcon-import
+          unzip -q "$ZIP" -d .gcon-import
+
+          python - <<'PY'
+          import json, re, shutil, html
+          from pathlib import Path
+
+          root = Path(".")
+          stage = root / ".gcon-import"
+          manifest_path = stage / "nursing-college-assets.json"
+          source_assets = stage / "assets/images/nursing-college"
+          page_path = root / "nursing-college.html"
+
+          if not manifest_path.is_file() or not source_assets.is_dir() or not page_path.is_file():
+              raise SystemExit("The ZIP is missing its manifest/assets or nursing-college.html.")
+
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          faculty = manifest.get("faculty", [])
+          groups = manifest.get("facilities", [])
+          if len(faculty) != 34:
+              raise SystemExit(f"Expected 34 faculty portraits, found {len(faculty)}.")
+          if sum(len(g.get("photos", [])) for g in groups) != 23:
+              raise SystemExit("Expected 23 facility photographs.")
+          for item in faculty:
+              if not (root / item["image"]).is_file() and not (stage / item["image"]).is_file():
+                  raise SystemExit("Missing faculty image: " + item["image"])
+          for group in groups:
+              for photo in group.get("photos", []):
+                  if not (stage / photo["image"]).is_file():
+                      raise SystemExit("Missing facility image: " + photo["image"])
+
+          target_assets = root / "assets/images/nursing-college"
+          if target_assets.exists():
+              shutil.rmtree(target_assets)
+          shutil.copytree(source_assets, target_assets)
+
+          page = page_path.read_text(encoding="utf-8")
+          faculty_start = page.find('<section class="mb-5" id="faculty">')
+          research_start = page.find('<section class="mb-5" id="research">')
+          if faculty_start < 0 or research_start < 0 or research_start <= faculty_start:
+              raise SystemExit("Could not locate the faculty/research sections.")
+          faculty_section = page[faculty_start:research_start]
+
+          table_match = re.search(r'(<table\\b[^>]*>)([\\s\\S]*?)(</table>)', faculty_section, re.I)
+          if not table_match:
+              raise SystemExit("Faculty table was not found.")
+          table_open, table_body, table_close = table_match.groups()
+          rows = re.findall(r'<tr\\b[\\s\\S]*?</tr>', table_body, re.I)
+          if len(rows) != 35:
+              raise SystemExit(f"Expected 1 header + 34 faculty rows, found {len(rows)}.")
+
+          header = re.sub(r'</tr>\\s*$', '<th>Photo</th></tr>', rows[0], flags=re.I)
+          new_rows = [header]
+          for index, record in enumerate(faculty, start=1):
+              row = rows[index]
+              photo_cell = (
+                  '<td class="nursing-faculty-photo-cell">'
+                  f'<img class="nursing-faculty-photo" src="{html.escape(record["image"], quote=True)}" '
+                  f'alt="{html.escape(record["name"], quote=True)}" loading="lazy">'
+                  '</td>'
+              )
+              row = re.sub(r'</tr>\\s*$', photo_cell + '</tr>', row, count=1, flags=re.I)
+              new_rows.append(row)
+          new_table = table_open + "\\n".join(new_rows) + table_close
+          faculty_section = faculty_section[:table_match.start()] + new_table + faculty_section[table_match.end():]
+          page = page[:faculty_start] + faculty_section + page[research_start:]
+
+          gallery_html = [
+              '<section class="mb-5" id="college-gallery">',
+              '<h2>College Infrastructure and Photo Gallery</h2>',
+              '<p>Photographs of the college building, learning laboratories, classrooms, clinical training and community health services.</p>'
+          ]
+          for group in groups:
+              gallery_html.append('<div class="nursing-gallery-group">')
+              gallery_html.append('<h3>' + html.escape(group["title"]) + '</h3>')
+              gallery_html.append('<div class="nursing-gallery-grid">')
+              for photo in group.get("photos", []):
+                  src = html.escape(photo["image"], quote=True)
+                  alt = html.escape(photo.get("alt", group["title"]), quote=True)
+                  gallery_html.append(
+                      f'<a class="nursing-gallery-item" href="{src}" target="_blank" rel="noopener">'
+                      f'<img src="{src}" alt="{alt}" loading="lazy">'
+                      '</a>'
+                  )
+              gallery_html.append('</div></div>')
+          gallery_html.append('</section>')
+          gallery_markup = "\\n".join(gallery_html)
+          if 'id="college-gallery"' in page:
+              raise SystemExit("College gallery section already exists; refusing duplicate insertion.")
+          research_start = page.find('<section class="mb-5" id="research">')
+          page = page[:research_start] + gallery_markup + "\\n" + page[research_start:]
+
+          css = """
+          <style id="nursing-college-photo-styles">
+          .nursing-faculty-photo-cell{min-width:100px;text-align:center}
+          .nursing-faculty-photo{display:block;width:86px;height:104px;object-fit:cover;object-position:center top;margin:4px auto;border:1px solid #dce2ec;border-radius:6px;background:#f5f7fb}
+          .nursing-gallery-group{margin:28px 0}
+          .nursing-gallery-group h3{font-size:1.2rem;color:#2e3192;margin:0 0 14px}
+          .nursing-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+          .nursing-gallery-item{display:block;overflow:hidden;border-radius:9px;background:#f0f2f6;border:1px solid #e1e5ed}
+          .nursing-gallery-item img{display:block;width:100%;height:210px;object-fit:cover;transition:transform .25s ease}
+          .nursing-gallery-item:hover img{transform:scale(1.035)}
+          @media(max-width:575px){.nursing-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.nursing-gallery-item img{height:145px}.nursing-faculty-photo{width:72px;height:90px}}
+          </style>
+          """
+          if "nursing-college-photo-styles" not in page:
+              page = page.replace("</head>", css + "\\n</head>", 1)
+
+          page_path.write_text(page, encoding="utf-8")
+          print(f"Installed {len(faculty)} faculty portraits and "
+                f"{sum(len(g.get('photos', [])) for g in groups)} facility photos.")
+          PY
+
+          rm -f "$ZIP"
+          rm -rf .gcon-import
+
+      - name: Commit nursing college assets and page update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nursing-college.html assets/images/nursing-college
+          git rm -f --ignore-unmatch GCON_nursing_college_assets.zip || true
+          git commit -m "Add nursing college faculty portraits and infrastructure gallery"
+          git push origin HEAD:main
