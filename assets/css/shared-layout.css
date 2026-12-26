@@ -1,7 +1,7 @@
 /* Central shared header and footer for every CGMC page. */
 .cgmc-shared-header{position:relative;z-index:1000;background:#fff;font-family:Ubuntu,Arial,sans-serif}
 .cgmc-contact-strip{background:#f1f5f7;color:#405663;font-size:.88rem}
-.cgmc-header-container{width:min(1320px,100% - 32px);margin:0 auto}
+.cgmc-header-container{width:calc(100% - 32px);max-width:1320px;margin:0 auto}
 .cgmc-contact-strip .cgmc-header-container{min-height:42px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .cgmc-contact-strip a,.cgmc-contact-strip span{color:#405663;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .cgmc-contact-strip a:hover{text-decoration:underline}
@@ -27,7 +27,7 @@
 .cgmc-dropdown-wide li{break-inside:avoid}
 .cgmc-shared-footer{width:100%;box-sizing:border-box;background:#2e3192;color:#fff;font-family:Ubuntu,Arial,sans-serif}
 .cgmc-footer-main{padding:46px 0 26px}
-.cgmc-footer-container{width:min(1180px,100% - 40px);margin:0 auto;display:grid;grid-template-columns:1.1fr .8fr 1fr;gap:40px}
+.cgmc-footer-container{width:calc(100% - 40px);max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr .8fr 1fr;gap:40px}
 .cgmc-footer-column h2{margin:0 0 20px;color:#fff;font:700 1.35rem Barlow,Ubuntu,Arial,sans-serif}
 .cgmc-footer-logo{display:block;width:78px;height:78px;object-fit:contain;margin:0 0 15px}
 .cgmc-footer-column p{display:flex;align-items:flex-start;gap:10px;margin:0 0 12px;color:#fff;font-size:.92rem;line-height:1.55;overflow-wrap:anywhere}
@@ -43,7 +43,7 @@
 .cgmc-footer-action:hover,.cgmc-footer-action:focus-visible{color:#fff;background:#282b87;text-decoration:none}
 .cgmc-footer-action:hover:before,.cgmc-footer-action:focus-visible:before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
 .cgmc-footer-action:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.cgmc-footer-copyright{width:min(1180px,100% - 40px);margin:0 auto;border-top:1px solid rgba(255,255,255,.18);padding:22px 0;display:flex;justify-content:space-between;gap:20px;color:#fff;font-size:.88rem;line-height:1.55}
+.cgmc-footer-copyright{width:calc(100% - 40px);max-width:1180px;margin:0 auto;border-top:1px solid rgba(255,255,255,.18);padding:22px 0;display:flex;justify-content:space-between;gap:20px;color:#fff;font-size:.88rem;line-height:1.55}
 .cgmc-footer-copyright a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .cgmc-social-footer{width:100%;box-sizing:border-box;background:#102f43;color:#fff;padding:26px 16px;text-align:center}
 .cgmc-social-inner{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
